@@ -1,0 +1,31 @@
+# Build output
+build/
+output/
+originFiles/
+*.o
+*.obj
+*.exe
+
+# Generated data files (large, regeneratable from source data)
+*.asc
+*.tif
+*.tiff
+*.r16
+*.raw
+*.pgm
+
+# CMake-generated files (in case CMake is ever run from the project root instead of build/)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Editor/IDE files
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
