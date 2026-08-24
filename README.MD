@@ -5,7 +5,7 @@ A C++ pipeline that converts real-world elevation data into Unreal Engine-ready 
 **Input:** SRTM elevation data (via [OpenTopography](https://opentopography.org))
 **Output:** A validated, 16-bit raw heightmap imported into Unreal Engine 5 as a real landscape
 
-![Mount Rainier landscape rendered in Unreal Engine](docs/rainier_render.png)
+![Mount Rainier landscape rendered in Unreal Engine](docs/MtRainerPeak.jpg)
 
 ## Why this project
 
